@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "killauramod",
+  "version": "${version}",
+  "name": "KillAura Mod",
+  "description": "Client-side practice menu and configurable keybind.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.killaura.KillAuraMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
